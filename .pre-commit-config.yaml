@@ -4,7 +4,7 @@
 #   prek run --all-files         # run against the whole tree
 repos:
   - repo: https://github.com/JohnnyMorganz/StyLua
-    rev: v2.6.0
+    rev: v2.7.0
     hooks:
       # downloads the release binary so no rust toolchain is needed
       - id: stylua-github
